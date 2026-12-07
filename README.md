@@ -10,7 +10,7 @@
 ## 🛠️ Tech Stack
 
 <p>
-  <img src="https://skillicons.dev/icons?i=js,html,css,cpp,py,cpp,c,react,github,vscode,figma,sqlite,ts,vite,nodejs,aws,arduino,latex,npm," />
+  <img src="https://skillicons.dev/icons?i=js,html,css,cpp,py,cpp,c,react,github,vscode,figma,sqlite,ts,vite,nodejs,aws,arduino,latex,npm,cloudflare,git,tailwind,azure" />
 </p>
 
 ---
