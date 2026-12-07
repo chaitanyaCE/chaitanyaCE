@@ -18,7 +18,7 @@
 ## 🚧 Current Focus Roadmap
 
 <p align="center">
-  <img src="https://img.shields.io/badge/BUILDING-SOFTWARE%20%26%20AUTOMATION-0969da?style=for-the-badge" alt="Stage 1" />
+  <strong>Building &mdash; Software &amp; Automation</strong>
   <br />
   🚀 <em>Building useful applications and finding simpler ways to solve everyday problems.</em>
 </p>
@@ -28,7 +28,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/CREATING-DESIGN%20%26%20COMMUNITY-2ea44f?style=for-the-badge" alt="Stage 2" />
+  <strong>Creating &mdash; Design &amp; Community</strong>
   <br />
   🏀 <em>Bringing creative ideas to life through design, media and community involvement.</em>
 </p>
@@ -38,7 +38,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/EXPLORING-TECHNOLOGY%20%26%20LEARNING-6e7681?style=for-the-badge" alt="Stage 3" />
+  <strong>Exploring &mdash; Technology &amp; Learning</strong>
   <br />
   🧠 <em>Exploring new technologies and learning more about how things work.</em>
 </p>
@@ -53,9 +53,7 @@
 
 ## 🎯 What Sets Me Apart
 
-![UX & Clarity](https://img.shields.io/badge/Focus-UX_%26_Clarity-2ea44f?style=for-the-badge)
-![Audit & Implementation](https://img.shields.io/badge/Process-Audit_%26_Implementation-0969da?style=for-the-badge)
-![Lifelong Learner](https://img.shields.io/badge/Mindset-Lifelong_Learner-6e7681?style=for-the-badge)
+🎨 **UX & Clarity** &nbsp; · &nbsp; 🛠️ **Audit & Implementation** &nbsp; · &nbsp; 🌱 **Lifelong Learner**
 
 > _"I enjoy building things that work well, feel intuitive and serve a purpose. Whether it's software, design or a creative project, I'm always looking for ways to make things a little better."_
 
@@ -81,8 +79,7 @@
 ## 🤝 Let's Collaborate
 Whether you're hiring for **Summer 2027**, working on an interesting project or simply want to chat about technology, design and creative ideas, I'd love to connect.
 
-[![Email Me](https://img.shields.io/badge/-Email%20Me-ea4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:c5patel@uwaterloo.ca)
-[![LinkedIn](https://img.shields.io/badge/-Connect%20on%20LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/chaitanya-patel-uwaterloo/)
+<a href="mailto:c5patel@uwaterloo.ca">✉️ <strong>Email Me</strong></a> &nbsp; · &nbsp; <a href="https://www.linkedin.com/in/chaitanya-patel-uwaterloo/"><img src="assets/linkedin.svg" width="16" height="16" alt="" /> <strong>Connect on LinkedIn</strong></a>
 
 ---
 
