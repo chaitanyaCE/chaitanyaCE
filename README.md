@@ -79,7 +79,7 @@
 ## 🤝 Let's Collaborate
 Whether you're hiring for **Summer 2027**, working on an interesting project or simply want to chat about technology, design and creative ideas, I'd love to connect.
 
-<a href="mailto:c5patel@uwaterloo.ca">✉️ <strong>Email Me</strong></a> &nbsp; · &nbsp; <a href="https://www.linkedin.com/in/chaitanya-patel-uwaterloo/"><img src="assets/linkedin.svg" width="16" height="16" alt="" /> <strong>Connect on LinkedIn</strong></a>
+<a href="mailto:c5patel@uwaterloo.ca"><img src="assets/email-contact.svg" width="92" height="20" alt="Email Me" /></a> &nbsp; · &nbsp; <a href="https://www.linkedin.com/in/chaitanya-patel-uwaterloo/"><img src="assets/linkedin-contact.svg" width="189" height="20" alt="Connect on LinkedIn" /></a>
 
 ---
 
