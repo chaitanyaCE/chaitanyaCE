@@ -83,3 +83,7 @@ Whether you're hiring for **Summer 2027**, working on an interesting project or 
 
 [![Email Me](https://img.shields.io/badge/-Email%20Me-ea4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:c5patel@uwaterloo.ca)
 [![LinkedIn](https://img.shields.io/badge/-Connect%20on%20LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/chaitanya-patel-uwaterloo/)
+
+---
+
+<p align="center"><em>Stay curious. Keep creating. Enjoy the process.</em></p>
